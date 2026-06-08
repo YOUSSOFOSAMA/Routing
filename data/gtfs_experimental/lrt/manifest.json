@@ -1,0 +1,75 @@
+{
+  "feed": "lrt",
+  "agency_id": "LRT",
+  "route_type": 0,
+  "stop_count": 19,
+  "point_placemarks": 19,
+  "line_placemarks": 3902,
+  "polygon_placemarks": 8,
+  "shape_geometry_source": "cairo_rail_projects.shp",
+  "routes": [
+    {
+      "route_id": "LRT_ADLY_10RAMADAN",
+      "stop_ids": [
+        "LRT_ADLY_MANSOUR",
+        "LRT_EL_OBOUR",
+        "LRT_FUTURE",
+        "LRT_EL_SHOROUK",
+        "LRT_NEW_HELIOPOLIS",
+        "LRT_BADR",
+        "LRT_INDUSTRIAL_PARK",
+        "LRT_NEW_OBOUR",
+        "LRT_WEST_10TH",
+        "LRT_10TH_RAMADAN",
+        "LRT_CITY_CENTER"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "route_id": "LRT_ADLY_CAPITAL",
+      "stop_ids": [
+        "LRT_ADLY_MANSOUR",
+        "LRT_EL_OBOUR",
+        "LRT_FUTURE",
+        "LRT_EL_SHOROUK",
+        "LRT_NEW_HELIOPOLIS",
+        "LRT_BADR",
+        "LRT_EL_ROBAIKEY",
+        "LRT_HADAYEK_AL_ASSEMA",
+        "LRT_CAPITAL_AIRPORT",
+        "LRT_ARTS_CULTURE",
+        "LRT_CATHEDRAL_NATIVITY",
+        "LRT_STRATEGIC_COMMAND",
+        "LRT_INTERNATIONAL_SPORTS_CITY",
+        "LRT_CENTRAL_CAPITAL"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "station_names": [
+    "مركز المدينة",
+    "العاشر من رمضان",
+    "غرب العاشر",
+    "عدلي منصور",
+    "العبور",
+    "المستقبل",
+    "الشروق",
+    "هليوبوليس",
+    "بدر",
+    "الروبيكي",
+    "حدائق العاصمة",
+    "مطار العاصمة",
+    "مدينة الفنون والثقافة",
+    "كاتدرائية الميلاد",
+    "القيادة الاستراتيجية",
+    "المنطقة الصناعية",
+    "العبور الجديدة",
+    "المدينة الرياضية الدولية",
+    "العاصمة المركزية"
+  ],
+  "notes": [
+    "Station coordinates are point placemarks from the local KMZ.",
+    "Service is frequency-based and experimental.",
+    "Branch route pattern confidence is lower where public operational details are incomplete."
+  ]
+}

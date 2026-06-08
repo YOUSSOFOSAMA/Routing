@@ -1,0 +1,26 @@
+{
+  "valid": true,
+  "errors": [],
+  "warnings": [],
+  "summary": {
+    "stops": 19,
+    "routes": 2,
+    "trips": 4,
+    "stop_times": 50,
+    "calendar_rows": 1
+  },
+  "custom_errors": [],
+  "custom_warnings": [],
+  "mode_summary": {
+    "LRT_ADLY_10RAMADAN": "lrt",
+    "LRT_ADLY_CAPITAL": "lrt"
+  },
+  "experimental_summary": {
+    "stops": 19,
+    "routes": 2,
+    "template_trips": 4,
+    "stop_times": 50,
+    "frequencies": 20,
+    "shapes": 2141
+  }
+}

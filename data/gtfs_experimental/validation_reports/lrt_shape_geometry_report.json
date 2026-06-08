@@ -1,0 +1,261 @@
+{
+  "used": true,
+  "source": "C:\\Users\\omaro\\Desktop\\semeser 8\\izee_backend\\data\\gtfs_experimental\\source_files\\cairo_rail_projects.shp",
+  "projection": "GEOGCS[\"WGS 84\", DATUM[\"World Geodetic System 1984\", SPHEROID[\"WGS 84\", 6378137.0, 298.257223563, AUTHORITY[\"EPSG\",\"7030\"]], AUTHORITY[\"EPSG\",\"6326\"]], PRIMEM[\"Greenwich\", 0.0, AUTHORITY[\"EPSG\",\"8901\"]], UNIT[\"degree\", 0.017453292519943295], AXIS[\"Geodetic longitude\", EAST], AXIS[\"Geodetic latitude\", NORTH], AUTHORITY[\"EPSG\",\"4326\"]]",
+  "shape_type": 3,
+  "bbox": [
+    29.761768091470422,
+    23.983860855437005,
+    34.13110699977171,
+    31.41660210800839
+  ],
+  "dbf_columns": [
+    {
+      "name": "ogc_fid",
+      "type": "N",
+      "length": 9,
+      "decimal_count": 0
+    },
+    {
+      "name": "gid",
+      "type": "N",
+      "length": 9,
+      "decimal_count": 0
+    },
+    {
+      "name": "route_id",
+      "type": "C",
+      "length": 254,
+      "decimal_count": 0
+    },
+    {
+      "name": "route_shor",
+      "type": "C",
+      "length": 254,
+      "decimal_count": 0
+    },
+    {
+      "name": "route_long",
+      "type": "C",
+      "length": 254,
+      "decimal_count": 0
+    },
+    {
+      "name": "route_desc",
+      "type": "C",
+      "length": 254,
+      "decimal_count": 0
+    },
+    {
+      "name": "trip_heads",
+      "type": "C",
+      "length": 254,
+      "decimal_count": 0
+    },
+    {
+      "name": "trip_short",
+      "type": "C",
+      "length": 254,
+      "decimal_count": 0
+    },
+    {
+      "name": "status",
+      "type": "C",
+      "length": 254,
+      "decimal_count": 0
+    },
+    {
+      "name": "project",
+      "type": "C",
+      "length": 254,
+      "decimal_count": 0
+    }
+  ],
+  "lrt_record_count": 8,
+  "lrt_records": [
+    {
+      "record_number": 5,
+      "route_id": "ET2",
+      "route_short_name": "Electric Train (LRT) Line 2",
+      "route_long_name": "Adly Mansour - New Administrative Capital                                                                                                                                                                                                                     New Administrative Capital",
+      "status": "ET(LRT)",
+      "point_count": 556,
+      "part_count": 1
+    },
+    {
+      "record_number": 9,
+      "route_id": "ET1",
+      "route_short_name": "Electric Train (LRT) Line 1",
+      "route_long_name": "Adly Mansour - Asher men Ramadan                                                                                                                                                                                                                              Asher men Ramadan",
+      "status": "ET(LRT)",
+      "point_count": 38,
+      "part_count": 1
+    },
+    {
+      "record_number": 10,
+      "route_id": "ET1",
+      "route_short_name": "Electric Train (LRT) Line 1",
+      "route_long_name": "Adly Mansour - Asher men Ramadan                                                                                                                                                                                                                              Adly Mansour",
+      "status": "ET(LRT)",
+      "point_count": 31,
+      "part_count": 1
+    },
+    {
+      "record_number": 13,
+      "route_id": "ET2",
+      "route_short_name": "Electric Train (LRT) Line 2",
+      "route_long_name": "Adly Mansour - New Administrative Capital                                                                                                                                                                                                                     Adly Mansour",
+      "status": "ET(LRT)",
+      "point_count": 177,
+      "part_count": 1
+    },
+    {
+      "record_number": 23,
+      "route_id": "ET1",
+      "route_short_name": "Electric Train (LRT) Line 1",
+      "route_long_name": "Adly Mansour - Asher men Ramadan                                                                                                                                                                                                                              Asher men Ramadan",
+      "status": "ET(LRT)",
+      "point_count": 178,
+      "part_count": 1
+    },
+    {
+      "record_number": 25,
+      "route_id": "ET1",
+      "route_short_name": "Electric Train (LRT) Line 1",
+      "route_long_name": "Adly Mansour - Asher men Ramadan                                                                                                                                                                                                                              Adly Mansour",
+      "status": "ET(LRT)",
+      "point_count": 108,
+      "part_count": 1
+    },
+    {
+      "record_number": 28,
+      "route_id": "ET2",
+      "route_short_name": "Electric Train (LRT) Line 2",
+      "route_long_name": "Adly Mansour - New Administrative Capital                                                                                                                                                                                                                     New Administrative Capital",
+      "status": "ET(LRT)",
+      "point_count": 273,
+      "part_count": 1
+    },
+    {
+      "record_number": 31,
+      "route_id": "ET2",
+      "route_short_name": "Electric Train (LRT) Line 2",
+      "route_long_name": "Adly Mansour - New Administrative Capital                                                                                                                                                                                                                     Adly Mansour",
+      "status": "ET(LRT)",
+      "point_count": 397,
+      "part_count": 1
+    }
+  ],
+  "shape_mappings": [
+    {
+      "shape_id": "LRT_ADLY_10RAMADAN_0",
+      "segments": [
+        {
+          "record_number": 5,
+          "source_route_id": "ET2",
+          "source_route_long": "Adly Mansour - New Administrati",
+          "source_status": "ET(LRT)",
+          "start_distance_m": 14.22,
+          "end_distance_m": 72.87
+        },
+        {
+          "record_number": 23,
+          "source_route_id": "ET1",
+          "source_route_long": "Adly Mansour - Asher men Ramada",
+          "source_status": "ET(LRT)",
+          "start_distance_m": 11.94,
+          "end_distance_m": 5.06
+        },
+        {
+          "record_number": 9,
+          "source_route_id": "ET1",
+          "source_route_long": "Adly Mansour - Asher men Ramada",
+          "source_status": "ET(LRT)",
+          "start_distance_m": 5.06,
+          "end_distance_m": 100.27
+        }
+      ],
+      "point_count": 443,
+      "distance_km": 53.853
+    },
+    {
+      "shape_id": "LRT_ADLY_10RAMADAN_1",
+      "segments": [
+        {
+          "record_number": 10,
+          "source_route_id": "ET1",
+          "source_route_long": "Adly Mansour - Asher men Ramada",
+          "source_status": "ET(LRT)",
+          "start_distance_m": 102.99,
+          "end_distance_m": 2.9
+        },
+        {
+          "record_number": 25,
+          "source_route_id": "ET1",
+          "source_route_long": "Adly Mansour - Asher men Ramada",
+          "source_status": "ET(LRT)",
+          "start_distance_m": 2.9,
+          "end_distance_m": 11.96
+        },
+        {
+          "record_number": 31,
+          "source_route_id": "ET2",
+          "source_route_long": "Adly Mansour - New Administrati",
+          "source_status": "ET(LRT)",
+          "start_distance_m": 73.13,
+          "end_distance_m": 12.66
+        }
+      ],
+      "point_count": 303,
+      "distance_km": 53.856
+    },
+    {
+      "shape_id": "LRT_ADLY_CAPITAL_0",
+      "segments": [
+        {
+          "record_number": 5,
+          "source_route_id": "ET2",
+          "source_route_long": "Adly Mansour - New Administrati",
+          "source_status": "ET(LRT)",
+          "start_distance_m": 14.22,
+          "end_distance_m": 11.54
+        },
+        {
+          "record_number": 28,
+          "source_route_id": "ET2",
+          "source_route_long": "Adly Mansour - New Administrati",
+          "source_status": "ET(LRT)",
+          "start_distance_m": 11.54,
+          "end_distance_m": 140.6
+        }
+      ],
+      "point_count": 824,
+      "distance_km": 76.623
+    },
+    {
+      "shape_id": "LRT_ADLY_CAPITAL_1",
+      "segments": [
+        {
+          "record_number": 13,
+          "source_route_id": "ET2",
+          "source_route_long": "Adly Mansour - New Administrati",
+          "source_status": "ET(LRT)",
+          "start_distance_m": 137.07,
+          "end_distance_m": 10.48
+        },
+        {
+          "record_number": 31,
+          "source_route_id": "ET2",
+          "source_route_long": "Adly Mansour - New Administrati",
+          "source_status": "ET(LRT)",
+          "start_distance_m": 10.48,
+          "end_distance_m": 12.66
+        }
+      ],
+      "point_count": 571,
+      "distance_km": 76.635
+    }
+  ],
+  "skipped": [],
+  "generated_shape_points": 2141
+}

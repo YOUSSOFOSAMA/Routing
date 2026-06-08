@@ -1,0 +1,7 @@
+key,value
+source_kmz,C:\Users\omaro\Desktop\semeser 8\izee_backend\data\gtfs_experimental\source_files\brt_stations_phase1.kmz
+source_pdf,C:\Users\omaro\Desktop\semeser 8\izee_backend\data\gtfs_experimental\source_files\brt_operational_data.pdf
+one_way_minutes_estimated,62
+dwell_seconds_estimated,30
+headways_seconds,"90 peak, 180 off-peak"
+status,experimental_not_official_gtfs

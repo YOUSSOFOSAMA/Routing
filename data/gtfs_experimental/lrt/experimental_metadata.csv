@@ -1,0 +1,9 @@
+key,value
+source_kmz,C:\Users\omaro\Desktop\semeser 8\izee_backend\data\gtfs_experimental\source_files\lrt_stations.kmz
+source_rail_projects_shp,C:\Users\omaro\Desktop\semeser 8\izee_backend\data\gtfs_experimental\source_files\cairo_rail_projects.shp
+station_point_count,19
+route_patterns,"LRT_ADLY_10RAMADAN, LRT_ADLY_CAPITAL"
+shape_geometry_source,cairo_rail_projects.shp
+headways_seconds,"600 peak, 1200 off-peak"
+commercial_speed_kph_estimated,55.0
+status,experimental_not_official_gtfs

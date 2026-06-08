@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "errors": [],
+  "warnings": [],
+  "summary": {
+    "stops": 14,
+    "routes": 1,
+    "trips": 2,
+    "stop_times": 28,
+    "calendar_rows": 1
+  },
+  "custom_errors": [],
+  "custom_warnings": [],
+  "mode_summary": {
+    "BRT_PHASE1": "brt"
+  },
+  "experimental_summary": {
+    "stops": 14,
+    "routes": 1,
+    "template_trips": 2,
+    "stop_times": 28,
+    "frequencies": 10,
+    "shapes": 28
+  }
+}

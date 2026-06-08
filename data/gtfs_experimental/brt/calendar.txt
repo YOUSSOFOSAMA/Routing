@@ -1,0 +1,2 @@
+service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
+BRT_EST_DAILY,1,1,1,1,1,1,1,20250601,20261231

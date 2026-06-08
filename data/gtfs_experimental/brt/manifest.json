@@ -1,0 +1,29 @@
+{
+  "feed": "brt",
+  "route_id": "BRT_PHASE1",
+  "agency_id": "BRT_EXP",
+  "stop_count": 14,
+  "trip_templates": 2,
+  "frequency_rows": 10,
+  "source_station_names": [
+    "نزلة قليوب",
+    "الشرقاوية",
+    "شبرا بنها",
+    "بهتيم",
+    "مسطرد",
+    "الخصوص",
+    "المرج",
+    "القلج",
+    "مؤسسة الزكاه",
+    "عرابي",
+    "السلام",
+    "عدلي منصور",
+    "طريق السويس",
+    "اكاديمية الشرطة"
+  ],
+  "notes": [
+    "Station coordinates are centroids from the source KMZ polygons.",
+    "Schedule is frequency-based and estimated from available operational notes.",
+    "Cross-feed transfers are left to the backend walking-transfer generator."
+  ]
+}

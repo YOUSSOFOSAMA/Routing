@@ -1,0 +1,2 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang
+BRT_EXP,Experimental Cairo BRT,https://izee.local/experimental-brt,Africa/Cairo,ar

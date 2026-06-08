@@ -1,0 +1,2 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color
+BRT_PHASE1,BRT_EXP,BRT,BRT Phase 1: Nazlet Qalyub - Police Academy,3,10B981,FFFFFF

@@ -1,0 +1,3 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color
+LRT_ADLY_10RAMADAN,LRT,LRT,LRT Adly Mansour - 10th of Ramadan / City Center,0,0891B2,FFFFFF
+LRT_ADLY_CAPITAL,LRT,LRT,LRT Adly Mansour - Central Capital,0,0891B2,FFFFFF
